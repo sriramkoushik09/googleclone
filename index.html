@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Google Search Clone</title>
+  <style>
+    * { margin:0; 
+        padding:0; 
+        box-sizing:border-box; 
+    }
+    body, html { 
+        width:100%; 
+        height:100%; 
+    }
+    .container {
+      width: 100vw;
+      height: 100vh;
+      background-color: chocolate;
+      background-image: url('image.png');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .center {
+      width:800px;
+      height: 500px;
+      border-radius:15px;
+      display:flex; 
+      flex-direction:column;
+      justify-content:center; 
+      align-items:center;
+      padding:20px; 
+      gap:30px;
+    }
+    .logo { 
+        width:300px; 
+    }
+    .search-bar {
+      display:flex; 
+      align-items:center;
+      background:white; 
+      border-radius:24px;
+      padding:10px; 
+      width:500px;
+       gap:10px;
+    }
+    .search-bar img { 
+        width:24px; 
+        height:24px; 
+        cursor:pointer; 
+    }
+    .search-bar img.icon-left { 
+        margin-right:5px; 
+    }
+    .search-bar input {
+
+      flex:1; 
+      border:none; 
+      outline:none; 
+      font-size:16px;
+    }
+    .shortcuts {
+      display:flex; 
+      gap:20px; 
+    }
+    .shortcut {
+      width:80px; 
+      height:80px; 
+      border-radius:10px;
+      display:flex; 
+      flex-direction: column;
+      align-items:center; 
+      justify-content:center;
+      box-shadow:0 2px 5px rgba(0,0,0,0.2);
+      cursor:pointer; 
+      transition:transform .2s;
+      padding: 10px;
+    }
+    .shortcut:hover { 
+      transform:scale(1.1); 
+    }
+    .search-bar form {
+       display: flex;
+       align-items: center;
+       width: 100%;
+       gap: 10px;
+    }
+    .shortcut img { 
+      width:40px; 
+      height:40px;
+      margin-bottom:8px ; 
+    }
+    .shortcut p{
+      font-size: 16px;
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="center">
+      <img src="google.png" alt="Google">
+      <div class="search-bar">
+        <form action="https://www.google.com/search?" style="display: flex; align-items: center; flex: 1; gap: 10px;">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" name="q" placeholder="Search Google or type a URL">
+          <img src="voiceicon.jpg" alt="Voice Icon" class="icon-right">
+          <img src="lens.png" alt="Lens Icon" class="icon-right">
+        </form>
+      </div>
+      <div class="shortcuts">
+        <div class="shortcut">
+          <img src="youtube.jpg" style="border-radius: 50%;" alt="YouTube">
+          <p>YouTube</p>
+        </div>
+        <div class="shortcut">
+          <img src="whatsapp.jpg" style="border-radius: 50%;" alt="Whatsapp">
+          <p>Whatsapp</p>
+        </div>
+        <div class="shortcut">
+          <img src="netflix.png"style="border-radius: 50%;" alt="Netflix">
+          <p>Netflix</p>
+        </div>
+        <div class="shortcut">
+          <img src="gmail.png" style="border-radius: 50%;" alt="Gmail">
+          <p>Gmail</p>
+        </div>
+        <div class="shortcut">
+          <img src="instagram.png" style="border-radius: 50%;" alt="Instagram">
+          <p>Instagram</p>
+        </div>
+        <div class="shortcut">
+          <img src="linkedin.jpg" style="border-radius: 50%;" alt="linkedin">
+          <p>Linkedin</p>
+        </div>
+        <div class="shortcut">
+          <img src="shortcut.jpg" style="border-radius: 50%;" alt="Shortcut">
+          <p>Shortcut</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
